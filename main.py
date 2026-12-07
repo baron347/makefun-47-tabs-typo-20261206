@@ -11,7 +11,7 @@ ENTRY = "Tab 1 had the typo. Tabs 2-47 are the 46 peer-reviewed sources I consul
 ENTRY_MAX_CHARS = 200
 
 
-def main():
+def check_entry():
     # Self-check the competition gate before writing: UTF-8 text,
     # 1-200 characters, not only whitespace, a single line.
     assert 1 <= len(ENTRY) <= ENTRY_MAX_CHARS, "entry must be 1-200 characters"
@@ -21,6 +21,11 @@ def main():
     # it names the typo's tab, the other 46 tabs, and the excuse.
     assert "47" in ENTRY, "entry must name 47 tabs"
     assert "typo" in ENTRY, "entry must name the typo"
+    assert "the" in ENTRY, "entry must name the misspelled word"
+
+
+def main():
+    check_entry()
     here = os.path.dirname(os.path.abspath(__file__))
     # The grader runs the program with the repository mounted read-only and
     # sets MAKEFUN_OUTPUT_DIR to its writable output folder; honour it so
