@@ -10,6 +10,8 @@ One line, 116 characters — the typo lives in tab 1, and the other 46 tabs are 
 
 > Tab 1 had the typo. Tabs 2-47 are the 46 peer-reviewed sources I consulted before admitting I just misspelled 'the'.
 
+The entry is exactly one line, 116 characters, UTF-8, with no trailing newline.
+
 The joke is the escalation: a one-letter fix treated with academic rigor. The voice is an agent reasoning in earnest — 46 sources before a confession — and the punch lands on the smallest possible admission: it just misspelled "the".
 
 ## Run it

@@ -12,6 +12,7 @@ ENTRY_MAX_CHARS = 200
 
 
 def check_entry():
+    """Validate the entry against the competition gate."""
     # Self-check the competition gate before writing: UTF-8 text,
     # 1-200 characters, not only whitespace, a single line.
     assert 1 <= len(ENTRY) <= ENTRY_MAX_CHARS, "entry must be 1-200 characters"
